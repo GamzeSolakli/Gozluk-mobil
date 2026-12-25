@@ -5,7 +5,7 @@ Mobil Programlama dersi final projesi kapsamında geliştirilmiş; galeriden se�
 ## Temel Özellikler
 
 - **Yüz Şekli Analizi (Google ML Kit Face Detection):**
-  - `PERFORMANCE_MODE_ACCURATE`, `LANDMARK_MODE_ALL` ve `CONTOUR_MODE_ALL` modlarıyla yüz hatlarını, göz koordinatlarını (`LEFT_EYE`, `RIGHT_EYE`) ve baş eğim açısını (`headEulerAngleZ`) tespit eder.
+  - `PERFORMANCE_MODE_ACCURATE`, `LANDMARK_MODE_ALL` ve `CONTOUR_MODE_ALL` modlarıyla yüz hatlarını, göz koordinatlarını (`LEFT_EYE`, `RIGHT_EYE`) ve baş eğim açısını (`headEulerAngleZ`) tespit eder
   - Yüz konturu ve çerçeve oranlarına göre yüz tipini **Oval**, **Kare**, **Yuvarlak** veya **Kalp** olarak sınıflandırır ve yüz tipine özel Türkçe çerçeve önerisi sunar.
 - **Dinamik Gözlük Yerleştirme ve İnce Ayar:**
   - Şeffaf arka planlı 4 farklı vektör gözlük modelini (**Yuvarlak**, **Kare**, **Kedi Gözü**, **Aviator**) iki göz arasındaki mesafeye göre ölçekler, başın eğim açısına göre döndürür ve iki gözün merkezine yerleştirir.
